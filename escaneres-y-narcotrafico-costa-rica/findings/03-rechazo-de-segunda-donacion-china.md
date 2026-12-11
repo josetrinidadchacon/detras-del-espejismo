@@ -56,7 +56,7 @@ A pesar de estas propuestas, el gobierno de Carlos Alvarado mantuvo la decisión
 
 ## Conclusión
 
-La segunda donación china fue resultado de una solicitud realizada por Costa Rica en 2014 y negociada durante varios años.
+La segunda donación China fue resultado de una solicitud realizada por Costa Rica en 2014 y negociada durante varios años.
 
 La administración Solís firmó el convenio de cooperación en 2017, pero también fue durante su gobierno cuando el CONAFAC tomó la decisión de declinar los equipos en mayo de 2018.
 
