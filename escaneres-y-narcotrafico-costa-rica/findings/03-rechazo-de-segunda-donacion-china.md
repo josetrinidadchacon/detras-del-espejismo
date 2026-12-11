@@ -4,9 +4,11 @@
 
 En noviembre de 2014, durante la administración de Luis Guillermo Solís (2014–2018), el entonces canciller Manuel González solicitó formalmente al Gobierno chino cooperación para adquirir al menos dos nuevos escáneres destinados a fortalecer los controles aduaneros y combatir el narcotráfico, el contrabando y otras actividades ilícitas.
 
-La solicitud surgió después de los problemas experimentados con los dos escáneres móviles donados anteriormente por China. Esta nueva gestión buscaba incorporar equipos con mejores capacidades para inspeccionar contenedores y vehículos en los puntos de ingreso y salida del país.
+La solicitud surgió después de los problemas experimentados con los dos escáneres móviles donados anteriormente por China. Para entonces, la experiencia de esa primera donación ya había evidenciado dificultades importantes: en julio de 2013, La Nación había informado que uno de los equipos había comenzado a operar en Puerto Limón, mientras el segundo seguía estacionado en Moín, sin que se hubiera logrado instalarlo. La nueva gestión buscaba incorporar equipos con mejores capacidades para inspeccionar contenedores y vehículos en los puntos de ingreso y salida del país.
 
 En septiembre de 2015, China aceptó avanzar con la donación y solicitó a Costa Rica las especificaciones técnicas de los equipos requeridos. Durante 2016, representantes chinos visitaron el país para evaluar las necesidades de inspección.
+
+En paralelo, en junio de 2015, el Gobierno de Solís había emitido la Directriz 029-MP, que trasladó al Ministerio de Agricultura y Ganadería, por medio del Servicio Fitosanitario del Estado, la responsabilidad de procurar el aprovechamiento de los dos escáneres originales. Así, mientras se negociaba una segunda donación, el Gobierno también intentaba reorganizar la gestión de los equipos que ya había recibido.
 
 La propuesta evolucionó hasta contemplar tres escáneres fijos o semifijos y la actualización de los dos equipos móviles originales. El convenio de cooperación económica y técnica fue firmado el 15 de septiembre de 2017 por los cancilleres Manuel González y Wang Yi, con Luis Guillermo Solís como testigo.
 
@@ -77,3 +79,9 @@ El episodio dejó sin concretar una segunda donación de equipos de inspección 
 
 - El Observador, 2019. *Gobierno sigue en firme con rechazo a escáneres chinos: ya quedó “zanjado” entre ambos países*.  
   https://observador.cr/gobierno-sigue-en-firme-con-rechazo-a-escaneres-chinos-ya-quedo-zanjado-entre-ambos-paises/
+
+- La Nación, 19 de julio de 2013. *Ministerio de Hacienda pagará $420 mil por salvar escáneres donados que estuvieron sin uso tres años*.  
+  https://www.nacion.com/el-pais/politica/ministerio-de-hacienda-pagara-420-mil-por-salvar-escaneres-donados-que-estuvieron-sin-uso-tres-anos/BQC4OTIT3ZHCRK2VJQAMG7OTRE/story/
+
+- La Gaceta, 26 de junio de 2015. Directriz 029-MP.  
+  https://www.imprentanacional.go.cr/pub/2015/06/26/COMP_26_06_2015.html
