@@ -14,7 +14,7 @@ La propuesta evolucionó hasta contemplar tres escáneres fijos o semifijos y la
 
 La cooperación contemplaba una donación equivalente a 100 millones de yuanes. El valor estimado del paquete, incluyendo equipos, instalación y otros componentes, rondaba los US$19 millones.
 
-## Las objeciones técnicas
+## Las objeciones técnicas y las primeras mejoras
 
 Durante el proceso de negociación surgieron diferencias entre las características de los equipos ofrecidos y las necesidades que Costa Rica había identificado.
 
@@ -28,41 +28,66 @@ Entre los aspectos cuestionados estaban:
 - Los costos de mantenimiento y la disponibilidad de soporte técnico.
 - La integración de los equipos con los sistemas informáticos aduaneros.
 
-En paralelo, Costa Rica había solicitado una evaluación técnica a la Oficina de Aduanas y Protección Fronteriza de Estados Unidos (CBP). El análisis recomendó una solución tecnológica diferente de la propuesta china.
+Costa Rica recibió evaluaciones técnicas del Organismo Internacional Regional de Sanidad Agropecuaria (OIRSA), que identificaron limitaciones relacionadas con la infraestructura, las características de los equipos y sus costos de mantenimiento. También solicitó una evaluación a la Oficina de Aduanas y Protección Fronteriza de Estados Unidos (CBP), cuyo análisis recomendó una solución tecnológica diferente de la propuesta china.
 
-También se recibieron evaluaciones del Organismo Internacional Regional de Sanidad Agropecuaria (OIRSA), que identificaron limitaciones relacionadas con la infraestructura, las características de los equipos y sus costos de mantenimiento.
+En octubre de 2017, representantes del Ministerio de Agricultura y Nuctech se reunieron para discutir los faltantes identificados. Según la información publicada posteriormente por CRHoy, la empresa aceptó discutir mejoras que incluían lectores de placas y números de contenedor, inspección de la parte inferior de los vehículos y detección de material radioactivo.
 
-En 2017, la empresa Nuctech aceptó discutir modificaciones para atender varias de las observaciones costarricenses. Entre las mejoras ofrecidas estaban la incorporación de sistemas de lectura de placas y números de contenedores, inspección inferior de vehículos y detección de material radioactivo.
+La discusión técnica continuó. En diciembre de 2017, CONAFAC solicitó información adicional sobre las especificaciones de los equipos fijos, sus condiciones de mantenimiento y las mejoras previstas para los dos equipos móviles originales.
 
-## El rechazo al final del gobierno Solís
+La respuesta china llegó el 16 de febrero de 2018 mediante el oficio DCI-073-18. Según el informe de gestión de Ivannia Quesada, esa comunicación incluyó información sobre los equipos fijos, pero no la información solicitada sobre la actualización de los móviles.
 
-El Consejo Nacional de Facilitación del Comercio (CONAFAC) encargó a un grupo de trabajo analizar las características y los costos de los equipos disponibles, así como las condiciones de mantenimiento de la eventual donación.
+## La evaluación y el rechazo al final del gobierno Solís
 
-El informe técnico identificó diferencias entre las necesidades del país y la propuesta recibida. Entre las objeciones estaban la infraestructura adicional necesaria para instalar los escáneres, la capacidad de procesamiento requerida y las condiciones de mantenimiento y propiedad intelectual.
+El 25 de enero de 2018, el Consejo Nacional de Facilitación del Comercio (CONAFAC) encargó a su grupo de trabajo analizar las características y los costos de las alternativas disponibles, incluyendo los costos de mantenimiento, y elaborar una recomendación técnica. También se planteó consultar a la Contraloría sobre la posibilidad de contratar directamente con un único proveedor.
+
+El informe resultante, identificado como CONAFAC-INF-GES-0001-2018 y fechado el 17 de abril de 2018, examinó los equipos fijos Nuctech MB1215HS y los móviles MT1213LT.
+
+Entre sus principales observaciones estaban:
+
+- **Infraestructura:** los equipos fijos eran del tipo *gantry* y requerían más espacio y obras civiles que los equipos tipo portal recomendados para las ubicaciones previstas.
+- **Capacidad de procesamiento:** el grupo técnico estimó una capacidad efectiva de 50 contenedores por hora, frente a una necesidad institucional de 150.
+- **Detección de radiación:** la información aportada se consideró insuficiente y requería una valoración formal del Ministerio de Salud.
+- **Funcionalidades adicionales:** incorporar detección de material radioactivo, lectura de placas y números de contenedor e imágenes de la parte inferior de los vehículos implicaba costos adicionales.
+- **Madurez tecnológica:** el grupo técnico consideró que incorporar esas modificaciones produciría un prototipo casi experimental, sin certeza sobre su funcionamiento, rendimiento y disponibilidad de repuestos.
+- **Interoperabilidad:** el sistema de procesamiento de imágenes propuesto por Nuctech limitaba la integración con equipos de otras marcas.
+- **Mantenimiento:** el informe estimó en US$9,55 millones el costo total de mantenimiento de los cinco equipos durante ocho años.
+- **Condiciones contractuales:** se señalaron preocupaciones sobre propiedad intelectual y resolución de controversias mediante arbitraje en Pekín.
+
+La recomendación fue no aceptar los tres equipos fijos ni las mejoras propuestas para los dos equipos móviles originales.
 
 El 7 de mayo de 2018, un día antes de que Carlos Alvarado asumiera la Presidencia, la entonces viceministra de Agricultura Ivannia Quesada comunicó formalmente la decisión de declinar la donación, tomada en el seno del CONAFAC.
 
-Por tanto, la decisión técnica y administrativa de rechazar los equipos se tomó durante la administración Solís, aunque su comunicación diplomática definitiva ocurrió durante el gobierno siguiente.
+Por tanto, la evaluación técnica y la decisión administrativa de rechazar los equipos se produjeron durante la administración Solís.
 
-## La confirmación durante el gobierno Alvarado
+## La confirmación y las nuevas ofertas durante el gobierno Alvarado
 
 El 27 de julio de 2018, la canciller Epsy Campbell comunicó formalmente a la Embajada de China la decisión costarricense de no aceptar la donación.
 
-Sin embargo, las conversaciones no terminaron inmediatamente. Durante 2019, Nuctech presentó nuevas propuestas para responder a las observaciones técnicas y económicas planteadas por Costa Rica.
+Sin embargo, las conversaciones no terminaron inmediatamente. Nuctech continuó presentando propuestas para responder a las observaciones técnicas y económicas planteadas por Costa Rica.
 
-Entre las mejoras ofrecidas estaban la instalación de software, la incorporación de funcionalidades adicionales, infraestructura para los equipos, repuestos y períodos adicionales de mantenimiento.
+En junio de 2019, la empresa presentó nuevas condiciones que modificaban algunos aspectos de la oferta. Según la correspondencia reportada por CRHoy, Nuctech ofreció ampliar a cuatro años la garantía de los cinco equipos, incluyendo mantenimiento preventivo, correctivo y repuestos sin costo para el Estado durante ese período.
 
-A pesar de estas propuestas, el gobierno de Carlos Alvarado mantuvo la decisión de no recibir los equipos. En septiembre de 2019, el viceministro de Comercio Exterior Duayner Salas indicó públicamente que la declinación ya había quedado zanjada entre ambos países.
+La empresa estimó que esa cooperación adicional representaba un ahorro de US$4,775 millones, equivalente al 31,83 % del valor de la donación.
+
+También ofreció suministrar e instalar software para conectar los equipos con los sistemas informáticos aduaneros, incorporar funcionalidades como lectura de placas e imágenes de la parte inferior de los vehículos y escanear sin costo los contenedores marítimos vacíos. En las comunicaciones reportadas también se mencionaron ofrecimientos de infraestructura y conexión eléctrica.
+
+Estas nuevas condiciones deben distinguirse de las evaluadas por el grupo técnico en abril de 2018. El informe de CONAFAC recomendó rechazar la propuesta que había examinado, mientras que las ofertas posteriores introdujeron cambios que no formaron parte de aquella evaluación.
+
+La existencia de nuevas ofertas tampoco demuestra por sí sola que las objeciones técnicas hubieran quedado resueltas o que las modificaciones hubieran sido probadas satisfactoriamente. Para determinarlo habría sido necesario contar con una evaluación técnica posterior de esas condiciones.
+
+En septiembre de 2019, el viceministro de Comercio Exterior Duayner Salas indicó públicamente que la declinación ya había quedado zanjada entre ambos países.
 
 ## Conclusión
 
-La segunda donación China fue resultado de una solicitud realizada por Costa Rica en 2014 y negociada durante varios años.
+La segunda donación china fue resultado de una solicitud realizada por Costa Rica en 2014 y negociada durante varios años.
 
-La administración Solís firmó el convenio de cooperación en 2017, pero también fue durante su gobierno cuando el CONAFAC tomó la decisión de declinar los equipos en mayo de 2018.
+La administración Solís firmó el convenio de cooperación en 2017, pero también fue durante su gobierno cuando el CONAFAC evaluó la propuesta y tomó la decisión de declinarla en mayo de 2018.
 
-La administración Alvarado comunicó formalmente el rechazo a China en julio de 2018 y mantuvo esa posición en 2019, incluso después de recibir nuevas propuestas de la empresa fabricante.
+La administración Alvarado comunicó formalmente el rechazo a China en julio de 2018 y mantuvo esa posición en 2019, incluso después de que Nuctech presentara nuevas condiciones económicas y técnicas.
 
-La documentación permite identificar objeciones técnicas y económicas que motivaron el rechazo, así como respuestas posteriores del proveedor. Para valorar la decisión es importante distinguir entre las deficiencias identificadas en la evaluación inicial y las modificaciones que Nuctech ofreció posteriormente. La existencia de esas ofertas no demuestra por sí sola que todas las objeciones hubieran quedado resueltas, pero sí forma parte del contexto que debe considerarse al analizar la decisión final.
+La documentación permite identificar objeciones concretas que motivaron la decisión inicial: capacidad de procesamiento, infraestructura, detección de radiación, interoperabilidad, mantenimiento y condiciones contractuales. También permite constatar que el proveedor respondió posteriormente con ofertas que modificaban algunas de esas condiciones, entre ellas una garantía de cuatro años con mantenimiento y repuestos sin costo.
+
+Por eso, el análisis del rechazo debe considerar dos momentos distintos: la evaluación técnica que fundamentó la decisión de mayo de 2018 y las nuevas ofertas presentadas después. Estas últimas forman parte del contexto de la decisión mantenida por el gobierno Alvarado, pero no permiten concluir, sin una evaluación técnica posterior, que todas las objeciones hubieran sido superadas.
 
 El episodio dejó sin concretar una segunda donación de equipos de inspección no intrusiva y cerró un proceso de cooperación iniciado cinco años antes.
 
@@ -71,7 +96,10 @@ El episodio dejó sin concretar una segunda donación de equipos de inspección 
 - CRHoy, 3 de septiembre de 2019. *Así fue como Costa Rica pidió escáneres a China y los rechazó justo antes de la entrega*.  
   https://crhoy.com/nacionales/asi-fue-como-costa-rica-pidio-escaneres-a-china-y-los-rechazo-justo-antes-de-la-entrega/
 
-- Ministerio de Agricultura y Ganadería. Informe final de gestión de Ivannia Quesada, viceministra (2015–2018). Incluye el trabajo técnico del CONAFAC y el análisis de las alternativas de inspección no intrusiva.  
+- CRHoy, 4 de septiembre de 2019. Reportaje sobre las nuevas condiciones ofrecidas por Nuctech y las razones del rechazo.  
+  https://crhoy.com/nacionales/epsy-campbell-insinuo-razones-politicas-para-rechazar-escaneres-de-china/
+
+- Ministerio de Agricultura y Ganadería. Informe final de gestión de Ivannia Quesada, viceministra (2015–2018). Incluye el informe CONAFAC-INF-GES-0001-2018 y el análisis de las alternativas de inspección no intrusiva.  
   https://ns1.infoagro.go.cr/transparencia/informes%20de%20fin%20de%20gestion/Inf-Viceministra-Ivannia-Quesada.pdf
 
 - El Observador, 30 de agosto de 2019. *Diputados molestos con Gobierno por rechazar donación de escáneres pedidos a China*.  
