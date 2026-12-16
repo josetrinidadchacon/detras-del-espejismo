@@ -1,7 +1,0 @@
-variable,description,unit,frequency,source,transformation,notes
-exchange_rate_monex,Tipo de cambio MONEX,colones por USD,diaria,BCCR,ninguna,Indicar si es promedio ponderado o cierre
-tpm,Tasa de Política Monetaria,porcentaje anual,por fecha de vigencia,BCCR,ninguna,Registrar fecha efectiva de cada cambio
-cpi_yoy,Variación interanual del IPC,porcentaje,mensual,INEC/BCCR,variación interanual,No confundir nivel del índice con inflación
-inflation_expectation_12m,Expectativa de inflación a 12 meses,porcentaje,según encuesta,BCCR,ninguna,Conservar definición y población encuestada
-stabilization_buy_usd,Compras de estabilización,USD,diaria/mensual,BCCR,agregación documentada,Separar de compras propias y SPNB
-stabilization_sell_usd,Ventas de estabilización,USD,diaria/mensual,BCCR,agregación documentada,Separar de ventas propias y SPNB
